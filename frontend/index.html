@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PixelVault | COBOL-Powered Game Store</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div>
+      <h1>🎮 PixelVault Games</h1>
+      <small>Spend $100+ for an automatic 10% Gamer Discount</small>
+    </div>
+    <span class="badge">Backend: GnuCOBOL Engine</span>
+  </header>
+
+  <div class="container">
+    <div id="catalog" class="grid"></div>
+
+    <div class="summary">
+      <h2>Order Summary</h2>
+      <div id="selected-list">Select game quantities to calculate via COBOL.</div>
+      <button onclick="processCheckout()">Calculate & Checkout</button>
+      <div id="output"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
